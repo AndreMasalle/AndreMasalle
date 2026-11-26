@@ -27,12 +27,12 @@
 <g transform="translate(28 82)">
 <rect width="414" height="142" rx="12" fill="#0a0d2a" fill-opacity=".85" stroke="#3b4290"><animate attributeName="stroke-opacity" values=".6;1;.6" dur="4s" repeatCount="indefinite"/></rect>
 <rect width="414" height="142" rx="12" fill="none" stroke="#f97316" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="120.1 971.3" filter="url(#glw)"><animate attributeName="stroke-dashoffset" from="0" to="-1091.4" dur="7s" begin="-0.0s" repeatCount="indefinite"/></rect>
-<text x="16" y="24" font-size="9" fill="#8089d6">• Santa2026Competition-TheElfCalculator</text>
-<text x="16" y="56" font-size="12.4" font-weight="700" fill="#eef0ff">Santa2026Competition-TheElfCalculator<tspan fill="#818cf8"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/> _</tspan></text>
+<text x="16" y="24" font-size="9" fill="#8089d6">• Datavidia-2026</text>
+<text x="16" y="56" font-size="17.0" font-weight="700" fill="#eef0ff">Datavidia-2026<tspan fill="#818cf8"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/> _</tspan></text>
 <text x="16" y="78" font-size="10" fill="#aab2f0">No description provided.</text>
 <rect x="16" y="90" width="124" height="18" rx="9" fill="#1b2150" stroke="#4f56b8" stroke-opacity=".7"/>
 <text x="78" y="102" font-size="9" fill="#c7cdfa" text-anchor="middle">Jupyter Notebook</text>
-<text x="16" y="126" font-size="10" fill="#6b74b8">updated 2d ago</text>
+<text x="16" y="126" font-size="10" fill="#6b74b8">updated today</text>
 <g transform="translate(354 71) rotate(-90)">
 <circle r="26" fill="none" stroke="#1e2350" stroke-width="7"/>
 <circle r="26" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="0.00"><animate attributeName="stroke-dashoffset" from="163.36" to="0.00" dur="1.6s" fill="freeze"/></circle>
@@ -41,48 +41,48 @@
 </g>
 <g transform="translate(458 82)">
 <rect width="414" height="142" rx="12" fill="#0a0d2a" fill-opacity=".85" stroke="#3b4290"><animate attributeName="stroke-opacity" values=".6;1;.6" dur="5s" repeatCount="indefinite"/></rect>
-<rect width="414" height="142" rx="12" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="120.1 971.3" filter="url(#glw)"><animate attributeName="stroke-dashoffset" from="0" to="-1091.4" dur="8s" begin="-2.3s" repeatCount="indefinite"/></rect>
+<rect width="414" height="142" rx="12" fill="none" stroke="#f97316" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="120.1 971.3" filter="url(#glw)"><animate attributeName="stroke-dashoffset" from="0" to="-1091.4" dur="8s" begin="-2.3s" repeatCount="indefinite"/></rect>
+<text x="16" y="24" font-size="9" fill="#8089d6">• Santa2026Competition-TheElfCalculator</text>
+<text x="16" y="56" font-size="12.4" font-weight="700" fill="#eef0ff">Santa2026Competition-TheElfCalculator<tspan fill="#818cf8"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/> _</tspan></text>
+<text x="16" y="78" font-size="10" fill="#aab2f0">No description provided.</text>
+<rect x="16" y="90" width="124" height="18" rx="9" fill="#1b2150" stroke="#4f56b8" stroke-opacity=".7"/>
+<text x="78" y="102" font-size="9" fill="#c7cdfa" text-anchor="middle">Jupyter Notebook</text>
+<text x="16" y="126" font-size="10" fill="#6b74b8">updated 3d ago</text>
+<g transform="translate(354 71) rotate(-90)">
+<circle r="26" fill="none" stroke="#1e2350" stroke-width="7"/>
+<circle r="26" fill="none" stroke="#f97316" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="0.00"><animate attributeName="stroke-dashoffset" from="163.36" to="0.00" dur="1.6s" fill="freeze"/></circle>
+</g>
+<text x="354" y="74" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">100%</text>
+</g>
+<g transform="translate(28 240)">
+<rect width="414" height="142" rx="12" fill="#0a0d2a" fill-opacity=".85" stroke="#3b4290"><animate attributeName="stroke-opacity" values=".6;1;.6" dur="6s" repeatCount="indefinite"/></rect>
+<rect width="414" height="142" rx="12" fill="none" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="120.1 971.3" filter="url(#glw)"><animate attributeName="stroke-dashoffset" from="0" to="-1091.4" dur="9s" begin="-4.6s" repeatCount="indefinite"/></rect>
 <text x="16" y="24" font-size="9" fill="#8089d6">• Cloud-Computing-Tasks</text>
 <text x="16" y="56" font-size="17.0" font-weight="700" fill="#eef0ff">Cloud-Computing-Tasks<tspan fill="#818cf8"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/> _</tspan></text>
 <text x="16" y="78" font-size="10" fill="#aab2f0">No description provided.</text>
 <rect x="16" y="90" width="48" height="18" rx="9" fill="#1b2150" stroke="#4f56b8" stroke-opacity=".7"/>
 <text x="40" y="102" font-size="9" fill="#c7cdfa" text-anchor="middle">HTML</text>
-<text x="16" y="126" font-size="10" fill="#6b74b8">updated 8d ago</text>
+<text x="16" y="126" font-size="10" fill="#6b74b8">updated 9d ago</text>
 <g transform="translate(354 71) rotate(-90)">
 <circle r="26" fill="none" stroke="#1e2350" stroke-width="7"/>
 <circle r="26" fill="none" stroke="#fb7185" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="102.92"><animate attributeName="stroke-dashoffset" from="163.36" to="102.92" dur="1.6s" fill="freeze"/></circle>
 </g>
 <text x="354" y="74" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">37%</text>
 </g>
-<g transform="translate(28 240)">
-<rect width="414" height="142" rx="12" fill="#0a0d2a" fill-opacity=".85" stroke="#3b4290"><animate attributeName="stroke-opacity" values=".6;1;.6" dur="6s" repeatCount="indefinite"/></rect>
-<rect width="414" height="142" rx="12" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="120.1 971.3" filter="url(#glw)"><animate attributeName="stroke-dashoffset" from="0" to="-1091.4" dur="9s" begin="-4.6s" repeatCount="indefinite"/></rect>
+<g transform="translate(458 240)">
+<rect width="414" height="142" rx="12" fill="#0a0d2a" fill-opacity=".85" stroke="#3b4290"><animate attributeName="stroke-opacity" values=".6;1;.6" dur="7s" repeatCount="indefinite"/></rect>
+<rect width="414" height="142" rx="12" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="120.1 971.3" filter="url(#glw)"><animate attributeName="stroke-dashoffset" from="0" to="-1091.4" dur="10s" begin="-6.9s" repeatCount="indefinite"/></rect>
 <text x="16" y="24" font-size="9" fill="#8089d6">• ZenoSphere</text>
 <text x="16" y="56" font-size="17.0" font-weight="700" fill="#eef0ff">ZenoSphere<tspan fill="#818cf8"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/> _</tspan></text>
 <text x="16" y="78" font-size="10" fill="#aab2f0">No description provided.</text>
 <rect x="16" y="90" width="86" height="18" rx="9" fill="#1b2150" stroke="#4f56b8" stroke-opacity=".7"/>
 <text x="59" y="102" font-size="9" fill="#c7cdfa" text-anchor="middle">TypeScript</text>
-<text x="16" y="126" font-size="10" fill="#6b74b8">updated 13d ago</text>
+<text x="16" y="126" font-size="10" fill="#6b74b8">updated 14d ago</text>
 <g transform="translate(354 71) rotate(-90)">
 <circle r="26" fill="none" stroke="#1e2350" stroke-width="7"/>
 <circle r="26" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="81.68"><animate attributeName="stroke-dashoffset" from="163.36" to="81.68" dur="1.6s" fill="freeze"/></circle>
 </g>
 <text x="354" y="74" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">50%</text>
-</g>
-<g transform="translate(458 240)">
-<rect width="414" height="142" rx="12" fill="#0a0d2a" fill-opacity=".85" stroke="#3b4290"><animate attributeName="stroke-opacity" values=".6;1;.6" dur="7s" repeatCount="indefinite"/></rect>
-<rect width="414" height="142" rx="12" fill="none" stroke="#60a5fa" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="120.1 971.3" filter="url(#glw)"><animate attributeName="stroke-dashoffset" from="0" to="-1091.4" dur="10s" begin="-6.9s" repeatCount="indefinite"/></rect>
-<text x="16" y="24" font-size="9" fill="#8089d6">• AI-Evaluation-Assigment</text>
-<text x="16" y="56" font-size="17.0" font-weight="700" fill="#eef0ff">AI-Evaluation-Assigment<tspan fill="#818cf8"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/> _</tspan></text>
-<text x="16" y="78" font-size="10" fill="#aab2f0">No description provided.</text>
-<rect x="16" y="90" width="60" height="18" rx="9" fill="#1b2150" stroke="#4f56b8" stroke-opacity=".7"/>
-<text x="46" y="102" font-size="9" fill="#c7cdfa" text-anchor="middle">Python</text>
-<text x="16" y="126" font-size="10" fill="#6b74b8">updated 19d ago</text>
-<g transform="translate(354 71) rotate(-90)">
-<circle r="26" fill="none" stroke="#1e2350" stroke-width="7"/>
-<circle r="26" fill="none" stroke="#60a5fa" stroke-width="7" stroke-linecap="round" stroke-dasharray="163.36" stroke-dashoffset="8.17"><animate attributeName="stroke-dashoffset" from="163.36" to="8.17" dur="1.6s" fill="freeze"/></circle>
-</g>
-<text x="354" y="74" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">95%</text>
 </g>
 </g>
 <rect x=".5" y=".5" width="899" height="411" rx="18" fill="none" stroke="#4f56b8" stroke-opacity=".6"/>
